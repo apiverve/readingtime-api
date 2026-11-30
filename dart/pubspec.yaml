@@ -1,6 +1,6 @@
 name: apiverve_readingtime
 description: "Reading Time Calculator estimates how long it will take to read a given text. It calculates reading time based on word count and customizable reading speed (WPM)."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/readingtime?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/readingtime-api/tree/main/dart
 
