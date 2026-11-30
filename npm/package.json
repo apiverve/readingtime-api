@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/readingtime",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Reading Time Calculator estimates how long it will take to read a given text. It calculates reading time based on word count and customizable reading speed (WPM).",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
